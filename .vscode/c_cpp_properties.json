@@ -1,0 +1,32 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "Linux-GCC13-C17",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64",
+      "includePath": [
+        "${workspaceFolder}/include",               // Seus headers
+        "${workspaceFolder}/tests/unity",          // Unity headers
+        "/usr/lib/gcc/x86_64-linux-gnu/13/include",       // Headers GCC internos
+        "/usr/include/x86_64-linux-gnu",           // Headers do sistema
+        "/usr/include",                             // Headers do sistema
+        "/usr/local/include"                        // Headers locais
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/include",
+          "${workspaceFolder}/tests/unity",
+          "/usr/lib/gcc/x86_64-linux-gnu/13/include",
+          "/usr/include/x86_64-linux-gnu",
+          "/usr/include",
+          "/usr/local/include"
+        ],
+        "limitSymbolsToIncludedHeaders": true,
+        "databaseFilename": ""
+      }
+    }
+  ]
+}
